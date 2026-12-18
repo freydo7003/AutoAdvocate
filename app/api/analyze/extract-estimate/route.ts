@@ -38,7 +38,7 @@ if (
     const imageDataUrl = `data:${file.type};base64,${base64Image}`;
 
     const response = await openai.responses.create({
-      model: "gpt-5",
+      model: "gpt-6.2-sol",
       input: [
         {
           role: "user",

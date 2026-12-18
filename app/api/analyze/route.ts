@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     }
 
     const response = await openai.responses.create({
-  model: "gpt-5",
+  model: "gpt-6.2-sol",
   input: `
 You are AutoAdvocate, a consumer-focused automotive repair analysis assistant.
 

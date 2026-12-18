@@ -67,7 +67,7 @@ export async function POST(request: Request) {
     }
 
 const response = await openai.responses.create({
-  model: "gpt-5",
+  model: "gpt-6.2-sol",
   input: `
 Review this vehicle repair estimate for a customer.
 
